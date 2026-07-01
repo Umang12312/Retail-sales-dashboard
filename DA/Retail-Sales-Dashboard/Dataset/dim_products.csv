@@ -1,0 +1,55 @@
+ProductID,Category,SubCategory,ProductName,UnitCost,UnitPrice
+PROD-0001,Furniture,Chairs,Executive Leather Chair,343.58,603.25
+PROD-0002,Furniture,Chairs,Mesh Office Chair,575.53,734.65
+PROD-0003,Furniture,Chairs,Folding Chair,193.42,336.4
+PROD-0004,Furniture,Chairs,Recliner,429.62,700.55
+PROD-0005,Furniture,Chairs,Bar Stool,171.79,243.88
+PROD-0006,Furniture,Tables,Conference Table,410.31,573.89
+PROD-0007,Furniture,Tables,Computer Desk,292.13,433.53
+PROD-0008,Furniture,Tables,Coffee Table,466.66,707.1
+PROD-0009,Furniture,Tables,Dining Table,72.43,118.36
+PROD-0010,Furniture,Tables,Round Table,56.53,76.91
+PROD-0011,Furniture,Bookcases,5-Shelf Bookcase,497.25,904.24
+PROD-0012,Furniture,Bookcases,Corner Bookcase,124.29,211.31
+PROD-0013,Furniture,Bookcases,Wall Bookcase,378.96,642.55
+PROD-0014,Furniture,Furnishings,Desk Lamp,536.13,958.17
+PROD-0015,Furniture,Furnishings,Wall Clock,381.92,671.98
+PROD-0016,Furniture,Furnishings,Floor Mirror,350.71,605.64
+PROD-0017,Office Supplies,Storage,Storage Bin,133.95,157.73
+PROD-0018,Office Supplies,Storage,File Cabinet,162.28,295.43
+PROD-0019,Office Supplies,Storage,Storage Box,327.49,537.22
+PROD-0020,Office Supplies,Storage,Shelving Unit,95.99,138.65
+PROD-0021,Office Supplies,Binders,3-Ring Binder,535.73,852.99
+PROD-0022,Office Supplies,Binders,View Binder,515.44,644.51
+PROD-0023,Office Supplies,Binders,Report Cover,304.66,371.05
+PROD-0024,Office Supplies,Paper,Copy Paper Ream,223.41,258.7
+PROD-0025,Office Supplies,Paper,Sticky Notes,149.42,279.86
+PROD-0026,Office Supplies,Paper,Notebook,589.26,980.01
+PROD-0027,Office Supplies,Art,Highlighter Set,456.27,572.75
+PROD-0028,Office Supplies,Art,Marker Pack,102.26,161.04
+PROD-0029,Office Supplies,Art,Colored Pencils,342.96,618.75
+PROD-0030,Office Supplies,Labels,Address Labels,94.55,160.64
+PROD-0031,Office Supplies,Labels,Shipping Labels,563.99,665.69
+PROD-0032,Office Supplies,Envelopes,Security Envelopes,458.79,607.35
+PROD-0033,Office Supplies,Envelopes,Catalog Envelopes,164.5,218.05
+PROD-0034,Office Supplies,Fasteners,Stapler,403.8,621.21
+PROD-0035,Office Supplies,Fasteners,Paper Clips,476.54,686.73
+PROD-0036,Office Supplies,Fasteners,Binder Clips,551.4,998.68
+PROD-0037,Office Supplies,Supplies,Scissors,31.62,51.74
+PROD-0038,Office Supplies,Supplies,Tape Dispenser,69.11,129.67
+PROD-0039,Office Supplies,Supplies,Hole Punch,383.07,519.11
+PROD-0040,Office Supplies,Appliances,Paper Shredder,447.21,708.37
+PROD-0041,Office Supplies,Appliances,Desk Fan,345.53,494.97
+PROD-0042,Office Supplies,Appliances,Calculator,232.08,369.18
+PROD-0043,Technology,Phones,Smartphone X200,539.75,652.22
+PROD-0044,Technology,Phones,Office Desk Phone,156.94,294.97
+PROD-0045,Technology,Phones,Wireless Headset,139.96,203.56
+PROD-0046,Technology,Machines,Laser Printer,491.8,692.84
+PROD-0047,Technology,Machines,All-in-One Copier,477.25,866.39
+PROD-0048,Technology,Machines,Label Maker,11.91,21.58
+PROD-0049,Technology,Accessories,Wireless Mouse,268.42,354.98
+PROD-0050,Technology,Accessories,Mechanical Keyboard,312.61,425.34
+PROD-0051,Technology,Accessories,USB Hub,96.94,122.92
+PROD-0052,Technology,Accessories,Laptop Stand,364.4,642.33
+PROD-0053,Technology,Copiers,Desktop Copier,399.38,583.48
+PROD-0054,Technology,Copiers,Industrial Copier,203.49,251.31

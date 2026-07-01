@@ -1,0 +1,801 @@
+CustomerID,CustomerName,Segment,Country,City,State,Region
+CUST-0001,Joseph Johnson,Consumer,United States,Chicago,Illinois,Central
+CUST-0002,Susan Baker,Consumer,United States,Tucson,Arizona,West
+CUST-0003,Patricia Garcia,Home Office,United States,Philadelphia,Pennsylvania,East
+CUST-0004,Margaret Rivera,Home Office,United States,Savannah,Georgia,South
+CUST-0005,Kimberly Smith,Corporate,United States,Annapolis,Maryland,East
+CUST-0006,Kimberly Martinez,Consumer,United States,Newark,New Jersey,East
+CUST-0007,Ronald Miller,Corporate,United States,Cincinnati,Ohio,Central
+CUST-0008,Jennifer Campbell,Corporate,United States,New Orleans,Louisiana,South
+CUST-0009,William Scott,Home Office,United States,Madison,Wisconsin,Central
+CUST-0010,Anthony Rivera,Corporate,United States,San Francisco,California,West
+CUST-0011,William Anderson,Corporate,United States,Reno,Nevada,West
+CUST-0012,Edward Hernandez,Home Office,United States,Columbus,Ohio,Central
+CUST-0013,Andrew Hall,Home Office,United States,Phoenix,Arizona,West
+CUST-0014,Ashley Hernandez,Home Office,United States,Memphis,Tennessee,South
+CUST-0015,Anna Anderson,Consumer,United States,Dallas,Texas,Central
+CUST-0016,Kevin Sanchez,Home Office,United States,Dallas,Texas,Central
+CUST-0017,Kevin Wilson,Consumer,United States,Memphis,Tennessee,South
+CUST-0018,Dorothy Rodriguez,Home Office,United States,Annapolis,Maryland,East
+CUST-0019,Scott Ramirez,Consumer,United States,Charlotte,North Carolina,South
+CUST-0020,Shirley Young,Consumer,United States,Los Angeles,California,West
+CUST-0021,Daniel Baker,Corporate,United States,New Orleans,Louisiana,South
+CUST-0022,Ronald Hill,Home Office,United States,Baton Rouge,Louisiana,South
+CUST-0023,Mary Baker,Home Office,United States,Colorado Springs,Colorado,West
+CUST-0024,Carol Davis,Corporate,United States,Detroit,Michigan,Central
+CUST-0025,James Campbell,Home Office,United States,Kansas City,Missouri,Central
+CUST-0026,Susan Green,Consumer,United States,Milwaukee,Wisconsin,Central
+CUST-0027,Melissa Carter,Home Office,United States,Richmond,Virginia,East
+CUST-0028,Michelle Young,Corporate,United States,San Diego,California,West
+CUST-0029,Steven Brown,Consumer,United States,Richmond,Virginia,East
+CUST-0030,Nicholas Jones,Home Office,United States,Pittsburgh,Pennsylvania,East
+CUST-0031,Nancy Taylor,Home Office,United States,Atlanta,Georgia,South
+CUST-0032,Donna Sanchez,Consumer,United States,Grand Rapids,Michigan,Central
+CUST-0033,Ashley Anderson,Home Office,United States,Portland,Oregon,West
+CUST-0034,Larry Anderson,Home Office,United States,New York City,New York,East
+CUST-0035,Linda Anderson,Consumer,United States,San Diego,California,West
+CUST-0036,Shirley Thomas,Consumer,United States,Madison,Wisconsin,Central
+CUST-0037,Helen Rodriguez,Corporate,United States,Savannah,Georgia,South
+CUST-0038,Anthony Miller,Corporate,United States,Colorado Springs,Colorado,West
+CUST-0039,Jeffrey Clark,Home Office,United States,Birmingham,Alabama,South
+CUST-0040,Richard Brown,Consumer,United States,Montgomery,Alabama,South
+CUST-0041,Ashley Gonzalez,Consumer,United States,Virginia Beach,Virginia,East
+CUST-0042,Jeffrey Lopez,Consumer,United States,Detroit,Michigan,Central
+CUST-0043,Ryan Scott,Consumer,United States,San Jose,California,West
+CUST-0044,Barbara Carter,Corporate,United States,Pittsburgh,Pennsylvania,East
+CUST-0045,Kathleen Wilson,Corporate,United States,Orlando,Florida,South
+CUST-0046,James Harris,Corporate,United States,Grand Rapids,Michigan,Central
+CUST-0047,Anna Nelson,Corporate,United States,Atlanta,Georgia,South
+CUST-0048,Betty Brown,Consumer,United States,Colorado Springs,Colorado,West
+CUST-0049,Michael Nguyen,Consumer,United States,New Orleans,Louisiana,South
+CUST-0050,Shirley Garcia,Home Office,United States,New York City,New York,East
+CUST-0051,Steven Sanchez,Home Office,United States,Phoenix,Arizona,West
+CUST-0052,Brandon Williams,Corporate,United States,Reno,Nevada,West
+CUST-0053,Mark Nelson,Corporate,United States,Springfield,Illinois,Central
+CUST-0054,Thomas Nelson,Consumer,United States,Grand Rapids,Michigan,Central
+CUST-0055,Mary Robinson,Consumer,United States,San Jose,California,West
+CUST-0056,Eric Taylor,Consumer,United States,Newark,New Jersey,East
+CUST-0057,Melissa Jackson,Home Office,United States,Worcester,Massachusetts,East
+CUST-0058,Angela Smith,Consumer,United States,Milwaukee,Wisconsin,Central
+CUST-0059,Dorothy Davis,Corporate,United States,Denver,Colorado,West
+CUST-0060,Joshua Hill,Consumer,United States,Annapolis,Maryland,East
+CUST-0061,Dorothy Allen,Consumer,United States,Charlotte,North Carolina,South
+CUST-0062,Jeffrey Moore,Consumer,United States,San Diego,California,West
+CUST-0063,Dorothy Hernandez,Home Office,United States,Baton Rouge,Louisiana,South
+CUST-0064,Mary Davis,Home Office,United States,Denver,Colorado,West
+CUST-0065,John White,Consumer,United States,Boston,Massachusetts,East
+CUST-0066,Donna White,Home Office,United States,Portland,Oregon,West
+CUST-0067,Ashley Nelson,Home Office,United States,Eugene,Oregon,West
+CUST-0068,Karen Thomas,Consumer,United States,Pittsburgh,Pennsylvania,East
+CUST-0069,Matthew Mitchell,Corporate,United States,Detroit,Michigan,Central
+CUST-0070,Daniel Hall,Corporate,United States,Las Vegas,Nevada,West
+CUST-0071,Donald Gonzalez,Consumer,United States,Raleigh,North Carolina,South
+CUST-0072,Donald Johnson,Corporate,United States,Worcester,Massachusetts,East
+CUST-0073,David Roberts,Home Office,United States,Cincinnati,Ohio,Central
+CUST-0074,Stephanie Baker,Corporate,United States,Houston,Texas,Central
+CUST-0075,Matthew Nguyen,Home Office,United States,Houston,Texas,Central
+CUST-0076,Sharon Thompson,Corporate,United States,Detroit,Michigan,Central
+CUST-0077,Brenda Gonzalez,Consumer,United States,San Antonio,Texas,Central
+CUST-0078,Jonathan Wright,Consumer,United States,Jersey City,New Jersey,East
+CUST-0079,Brian Flores,Home Office,United States,Milwaukee,Wisconsin,Central
+CUST-0080,Kenneth Allen,Corporate,United States,Madison,Wisconsin,Central
+CUST-0081,Stephanie Hall,Consumer,United States,Kansas City,Missouri,Central
+CUST-0082,Rebecca Nelson,Home Office,United States,Birmingham,Alabama,South
+CUST-0083,Justin Martin,Corporate,United States,New Orleans,Louisiana,South
+CUST-0084,Joshua Wilson,Corporate,United States,Baton Rouge,Louisiana,South
+CUST-0085,Ryan Lewis,Home Office,United States,Virginia Beach,Virginia,East
+CUST-0086,Nancy Nelson,Consumer,United States,Eugene,Oregon,West
+CUST-0087,Steven Baker,Consumer,United States,Chicago,Illinois,Central
+CUST-0088,Patricia Williams,Corporate,United States,Boston,Massachusetts,East
+CUST-0089,Rebecca Green,Corporate,United States,Annapolis,Maryland,East
+CUST-0090,Stephanie Thomas,Consumer,United States,Baltimore,Maryland,East
+CUST-0091,Jeffrey Anderson,Consumer,United States,Annapolis,Maryland,East
+CUST-0092,Anna Thomas,Corporate,United States,Las Vegas,Nevada,West
+CUST-0093,Angela Scott,Home Office,United States,Grand Rapids,Michigan,Central
+CUST-0094,Laura Hernandez,Consumer,United States,Memphis,Tennessee,South
+CUST-0095,Kimberly Roberts,Corporate,United States,Birmingham,Alabama,South
+CUST-0096,Ryan Jones,Corporate,United States,Springfield,Illinois,Central
+CUST-0097,Kevin Wright,Consumer,United States,Seattle,Washington,West
+CUST-0098,Deborah Hall,Consumer,United States,Baltimore,Maryland,East
+CUST-0099,Rebecca Clark,Corporate,United States,St. Louis,Missouri,Central
+CUST-0100,Linda Wilson,Home Office,United States,Nashville,Tennessee,South
+CUST-0101,Ronald Walker,Corporate,United States,Eugene,Oregon,West
+CUST-0102,Rebecca Wright,Corporate,United States,Boston,Massachusetts,East
+CUST-0103,Sharon Young,Home Office,United States,Reno,Nevada,West
+CUST-0104,Stephanie Campbell,Home Office,United States,Boston,Massachusetts,East
+CUST-0105,Stephen Johnson,Consumer,United States,New Orleans,Louisiana,South
+CUST-0106,Jeffrey Rodriguez,Corporate,United States,Atlanta,Georgia,South
+CUST-0107,Ronald Lee,Corporate,United States,Worcester,Massachusetts,East
+CUST-0108,Ronald Moore,Corporate,United States,Charlotte,North Carolina,South
+CUST-0109,Robert Mitchell,Home Office,United States,Portland,Oregon,West
+CUST-0110,David Roberts,Consumer,United States,San Francisco,California,West
+CUST-0111,Robert Flores,Corporate,United States,Philadelphia,Pennsylvania,East
+CUST-0112,Joseph Torres,Corporate,United States,Worcester,Massachusetts,East
+CUST-0113,Nancy Hill,Consumer,United States,Spokane,Washington,West
+CUST-0114,Scott Johnson,Corporate,United States,St. Louis,Missouri,Central
+CUST-0115,Margaret Jones,Home Office,United States,Albany,New York,East
+CUST-0116,Brandon Davis,Home Office,United States,Eugene,Oregon,West
+CUST-0117,Melissa Jones,Corporate,United States,San Antonio,Texas,Central
+CUST-0118,Susan Ramirez,Home Office,United States,Madison,Wisconsin,Central
+CUST-0119,Karen Ramirez,Home Office,United States,Annapolis,Maryland,East
+CUST-0120,Stephen Roberts,Home Office,United States,Memphis,Tennessee,South
+CUST-0121,Pamela Moore,Corporate,United States,Chicago,Illinois,Central
+CUST-0122,Laura Thomas,Corporate,United States,Baton Rouge,Louisiana,South
+CUST-0123,Patricia Young,Consumer,United States,Springfield,Illinois,Central
+CUST-0124,Amanda Taylor,Home Office,United States,Cincinnati,Ohio,Central
+CUST-0125,Kimberly Scott,Consumer,United States,Phoenix,Arizona,West
+CUST-0126,Steven Campbell,Home Office,United States,Nashville,Tennessee,South
+CUST-0127,Gary Adams,Consumer,United States,Nashville,Tennessee,South
+CUST-0128,Emily Anderson,Corporate,United States,Birmingham,Alabama,South
+CUST-0129,Scott White,Corporate,United States,Baton Rouge,Louisiana,South
+CUST-0130,Larry Perez,Corporate,United States,Madison,Wisconsin,Central
+CUST-0131,Donna Taylor,Corporate,United States,Buffalo,New York,East
+CUST-0132,Jessica Mitchell,Home Office,United States,Philadelphia,Pennsylvania,East
+CUST-0133,Kathleen Moore,Corporate,United States,Dallas,Texas,Central
+CUST-0134,Sandra White,Home Office,United States,Newark,New Jersey,East
+CUST-0135,Stephen Rodriguez,Home Office,United States,Houston,Texas,Central
+CUST-0136,Emily Hall,Consumer,United States,Annapolis,Maryland,East
+CUST-0137,Mary Torres,Corporate,United States,Grand Rapids,Michigan,Central
+CUST-0138,Carol Lopez,Consumer,United States,Eugene,Oregon,West
+CUST-0139,David Sanchez,Consumer,United States,Miami,Florida,South
+CUST-0140,Karen Torres,Consumer,United States,Dallas,Texas,Central
+CUST-0141,Anna Carter,Home Office,United States,New Orleans,Louisiana,South
+CUST-0142,Ronald Lewis,Corporate,United States,Raleigh,North Carolina,South
+CUST-0143,Justin Flores,Consumer,United States,Phoenix,Arizona,West
+CUST-0144,Betty Taylor,Consumer,United States,Seattle,Washington,West
+CUST-0145,Larry Jones,Corporate,United States,Rochester,New York,East
+CUST-0146,Brandon Walker,Corporate,United States,Dallas,Texas,Central
+CUST-0147,Joshua Hall,Corporate,United States,Orlando,Florida,South
+CUST-0148,Pamela Nelson,Home Office,United States,Boston,Massachusetts,East
+CUST-0149,Donald Adams,Consumer,United States,Newark,New Jersey,East
+CUST-0150,Linda Hernandez,Corporate,United States,St. Louis,Missouri,Central
+CUST-0151,Jessica Robinson,Corporate,United States,Madison,Wisconsin,Central
+CUST-0152,Eric Wright,Home Office,United States,Nashville,Tennessee,South
+CUST-0153,Jennifer Ramirez,Consumer,United States,St. Louis,Missouri,Central
+CUST-0154,Barbara Anderson,Home Office,United States,Colorado Springs,Colorado,West
+CUST-0155,Jennifer Carter,Corporate,United States,Worcester,Massachusetts,East
+CUST-0156,Lisa Nguyen,Consumer,United States,Montgomery,Alabama,South
+CUST-0157,Gary Thompson,Home Office,United States,Raleigh,North Carolina,South
+CUST-0158,Susan Hernandez,Corporate,United States,Grand Rapids,Michigan,Central
+CUST-0159,Stephanie Carter,Corporate,United States,Las Vegas,Nevada,West
+CUST-0160,Paul Lee,Home Office,United States,Las Vegas,Nevada,West
+CUST-0161,Helen Robinson,Home Office,United States,Orlando,Florida,South
+CUST-0162,Edward Flores,Consumer,United States,Montgomery,Alabama,South
+CUST-0163,Mark Moore,Home Office,United States,Jersey City,New Jersey,East
+CUST-0164,Nicholas Davis,Home Office,United States,Denver,Colorado,West
+CUST-0165,Daniel Martin,Consumer,United States,Tucson,Arizona,West
+CUST-0166,Donald Davis,Corporate,United States,Orlando,Florida,South
+CUST-0167,Emily Allen,Corporate,United States,Grand Rapids,Michigan,Central
+CUST-0168,Ashley Robinson,Home Office,United States,Boston,Massachusetts,East
+CUST-0169,Shirley Mitchell,Corporate,United States,Albany,New York,East
+CUST-0170,Carol Allen,Home Office,United States,Austin,Texas,Central
+CUST-0171,Kenneth Nguyen,Home Office,United States,Savannah,Georgia,South
+CUST-0172,Kathleen Thompson,Corporate,United States,St. Louis,Missouri,Central
+CUST-0173,Michelle Gonzalez,Consumer,United States,Virginia Beach,Virginia,East
+CUST-0174,Jason Williams,Home Office,United States,Madison,Wisconsin,Central
+CUST-0175,Ronald Harris,Consumer,United States,Boston,Massachusetts,East
+CUST-0176,Eric Nguyen,Consumer,United States,San Antonio,Texas,Central
+CUST-0177,Angela Robinson,Corporate,United States,Denver,Colorado,West
+CUST-0178,Karen Jones,Home Office,United States,Raleigh,North Carolina,South
+CUST-0179,Timothy Adams,Corporate,United States,Eugene,Oregon,West
+CUST-0180,Nicholas Wright,Consumer,United States,Phoenix,Arizona,West
+CUST-0181,Joshua Anderson,Home Office,United States,Las Vegas,Nevada,West
+CUST-0182,Richard Lewis,Consumer,United States,Annapolis,Maryland,East
+CUST-0183,Jennifer Lee,Corporate,United States,Eugene,Oregon,West
+CUST-0184,Sharon Martinez,Home Office,United States,Virginia Beach,Virginia,East
+CUST-0185,Lisa Hernandez,Home Office,United States,Rochester,New York,East
+CUST-0186,Steven Young,Home Office,United States,Pittsburgh,Pennsylvania,East
+CUST-0187,Paul Robinson,Corporate,United States,Milwaukee,Wisconsin,Central
+CUST-0188,Joshua Baker,Corporate,United States,Rochester,New York,East
+CUST-0189,Pamela Martin,Corporate,United States,Montgomery,Alabama,South
+CUST-0190,Kenneth Gonzalez,Consumer,United States,Nashville,Tennessee,South
+CUST-0191,Ronald Torres,Home Office,United States,St. Louis,Missouri,Central
+CUST-0192,Emily Johnson,Home Office,United States,Charlotte,North Carolina,South
+CUST-0193,Michael Hill,Home Office,United States,Charlotte,North Carolina,South
+CUST-0194,Amanda Anderson,Home Office,United States,Virginia Beach,Virginia,East
+CUST-0195,Sarah Green,Corporate,United States,Denver,Colorado,West
+CUST-0196,Ryan Williams,Consumer,United States,Milwaukee,Wisconsin,Central
+CUST-0197,Emily Lee,Consumer,United States,Atlanta,Georgia,South
+CUST-0198,Helen White,Corporate,United States,Springfield,Illinois,Central
+CUST-0199,Emily Mitchell,Consumer,United States,San Antonio,Texas,Central
+CUST-0200,Charles Carter,Home Office,United States,Annapolis,Maryland,East
+CUST-0201,Edward Garcia,Home Office,United States,Tampa,Florida,South
+CUST-0202,Jessica Robinson,Home Office,United States,Madison,Wisconsin,Central
+CUST-0203,Ronald Green,Corporate,United States,Dallas,Texas,Central
+CUST-0204,Patricia Flores,Home Office,United States,Kansas City,Missouri,Central
+CUST-0205,David Green,Home Office,United States,Montgomery,Alabama,South
+CUST-0206,Jason Davis,Corporate,United States,New York City,New York,East
+CUST-0207,Amy Davis,Consumer,United States,Tacoma,Washington,West
+CUST-0208,Deborah Robinson,Home Office,United States,Madison,Wisconsin,Central
+CUST-0209,Karen Clark,Corporate,United States,Reno,Nevada,West
+CUST-0210,John Hall,Corporate,United States,Springfield,Illinois,Central
+CUST-0211,Steven White,Home Office,United States,Colorado Springs,Colorado,West
+CUST-0212,Amanda Brown,Consumer,United States,Charlotte,North Carolina,South
+CUST-0213,Jacob Garcia,Consumer,United States,Baltimore,Maryland,East
+CUST-0214,Brian Thomas,Consumer,United States,Richmond,Virginia,East
+CUST-0215,Larry Wilson,Consumer,United States,Pittsburgh,Pennsylvania,East
+CUST-0216,Brandon Smith,Home Office,United States,Chicago,Illinois,Central
+CUST-0217,Paul Lopez,Consumer,United States,Denver,Colorado,West
+CUST-0218,Mary Thompson,Consumer,United States,Virginia Beach,Virginia,East
+CUST-0219,Matthew Taylor,Corporate,United States,Tacoma,Washington,West
+CUST-0220,Angela Davis,Corporate,United States,Reno,Nevada,West
+CUST-0221,Shirley Nguyen,Home Office,United States,Las Vegas,Nevada,West
+CUST-0222,Jennifer Campbell,Consumer,United States,Detroit,Michigan,Central
+CUST-0223,Kathleen Sanchez,Corporate,United States,Birmingham,Alabama,South
+CUST-0224,Ryan Jones,Consumer,United States,Portland,Oregon,West
+CUST-0225,Thomas Moore,Corporate,United States,Grand Rapids,Michigan,Central
+CUST-0226,Eric Hill,Home Office,United States,Miami,Florida,South
+CUST-0227,Larry Campbell,Consumer,United States,Worcester,Massachusetts,East
+CUST-0228,Jason Perez,Home Office,United States,Memphis,Tennessee,South
+CUST-0229,Richard Lee,Corporate,United States,Raleigh,North Carolina,South
+CUST-0230,Karen Baker,Consumer,United States,Miami,Florida,South
+CUST-0231,Barbara Ramirez,Consumer,United States,Colorado Springs,Colorado,West
+CUST-0232,Anna Brown,Corporate,United States,Milwaukee,Wisconsin,Central
+CUST-0233,Amanda Nelson,Corporate,United States,Birmingham,Alabama,South
+CUST-0234,Brandon Martin,Consumer,United States,Dallas,Texas,Central
+CUST-0235,Kathleen Anderson,Consumer,United States,Eugene,Oregon,West
+CUST-0236,Kimberly Torres,Home Office,United States,Boston,Massachusetts,East
+CUST-0237,Andrew Johnson,Corporate,United States,Jersey City,New Jersey,East
+CUST-0238,George Smith,Consumer,United States,Pittsburgh,Pennsylvania,East
+CUST-0239,Charles Mitchell,Consumer,United States,San Jose,California,West
+CUST-0240,Ronald Clark,Corporate,United States,Charlotte,North Carolina,South
+CUST-0241,Donna Campbell,Consumer,United States,Kansas City,Missouri,Central
+CUST-0242,Karen Hernandez,Corporate,United States,Denver,Colorado,West
+CUST-0243,Ryan Nelson,Corporate,United States,Memphis,Tennessee,South
+CUST-0244,Andrew Wilson,Consumer,United States,Eugene,Oregon,West
+CUST-0245,Joshua Baker,Consumer,United States,Baton Rouge,Louisiana,South
+CUST-0246,Donald Sanchez,Corporate,United States,San Francisco,California,West
+CUST-0247,Betty Roberts,Corporate,United States,Jersey City,New Jersey,East
+CUST-0248,Jessica Smith,Consumer,United States,Montgomery,Alabama,South
+CUST-0249,Thomas Harris,Consumer,United States,Virginia Beach,Virginia,East
+CUST-0250,Timothy Mitchell,Corporate,United States,Las Vegas,Nevada,West
+CUST-0251,Elizabeth Lee,Home Office,United States,Baton Rouge,Louisiana,South
+CUST-0252,Rebecca Jackson,Corporate,United States,Las Vegas,Nevada,West
+CUST-0253,Nancy Flores,Consumer,United States,Montgomery,Alabama,South
+CUST-0254,Sharon Miller,Home Office,United States,Worcester,Massachusetts,East
+CUST-0255,William Sanchez,Consumer,United States,Madison,Wisconsin,Central
+CUST-0256,Brian Roberts,Home Office,United States,New York City,New York,East
+CUST-0257,Shirley Gonzalez,Home Office,United States,Cincinnati,Ohio,Central
+CUST-0258,Charles Thomas,Consumer,United States,Spokane,Washington,West
+CUST-0259,Matthew Hill,Consumer,United States,Baltimore,Maryland,East
+CUST-0260,Amy Robinson,Home Office,United States,Montgomery,Alabama,South
+CUST-0261,Kevin Martinez,Corporate,United States,Jacksonville,Florida,South
+CUST-0262,Kenneth Moore,Corporate,United States,Portland,Oregon,West
+CUST-0263,Cynthia Lewis,Corporate,United States,San Diego,California,West
+CUST-0264,Elizabeth Adams,Corporate,United States,Tucson,Arizona,West
+CUST-0265,Scott Scott,Corporate,United States,Las Vegas,Nevada,West
+CUST-0266,Nicole Walker,Consumer,United States,Rochester,New York,East
+CUST-0267,Carol Rivera,Consumer,United States,Phoenix,Arizona,West
+CUST-0268,Ashley Rivera,Corporate,United States,Nashville,Tennessee,South
+CUST-0269,Melissa Jackson,Home Office,United States,Memphis,Tennessee,South
+CUST-0270,Brandon Brown,Consumer,United States,Austin,Texas,Central
+CUST-0271,Anna Baker,Home Office,United States,Raleigh,North Carolina,South
+CUST-0272,Nicole Martinez,Corporate,United States,Dallas,Texas,Central
+CUST-0273,Donna Adams,Corporate,United States,Atlanta,Georgia,South
+CUST-0274,Anna Harris,Home Office,United States,Chicago,Illinois,Central
+CUST-0275,Jeffrey Allen,Corporate,United States,Austin,Texas,Central
+CUST-0276,Lisa Wilson,Consumer,United States,Detroit,Michigan,Central
+CUST-0277,Sarah Martinez,Home Office,United States,Portland,Oregon,West
+CUST-0278,Helen Mitchell,Home Office,United States,Colorado Springs,Colorado,West
+CUST-0279,Thomas Hill,Consumer,United States,Atlanta,Georgia,South
+CUST-0280,Emma Hernandez,Corporate,United States,Jacksonville,Florida,South
+CUST-0281,Steven Lewis,Consumer,United States,Madison,Wisconsin,Central
+CUST-0282,Stephen Thomas,Corporate,United States,Detroit,Michigan,Central
+CUST-0283,Brenda Lewis,Home Office,United States,Raleigh,North Carolina,South
+CUST-0284,Angela Clark,Corporate,United States,Philadelphia,Pennsylvania,East
+CUST-0285,Michael Adams,Home Office,United States,Charlotte,North Carolina,South
+CUST-0286,Jonathan Davis,Corporate,United States,Dallas,Texas,Central
+CUST-0287,Laura Allen,Consumer,United States,Boston,Massachusetts,East
+CUST-0288,Laura Thompson,Corporate,United States,Las Vegas,Nevada,West
+CUST-0289,Eric White,Corporate,United States,Boston,Massachusetts,East
+CUST-0290,Donald Johnson,Consumer,United States,Austin,Texas,Central
+CUST-0291,Sarah Williams,Home Office,United States,Detroit,Michigan,Central
+CUST-0292,Gary Lewis,Corporate,United States,Los Angeles,California,West
+CUST-0293,Betty Martinez,Consumer,United States,Tampa,Florida,South
+CUST-0294,Kenneth Davis,Home Office,United States,Spokane,Washington,West
+CUST-0295,Emma Robinson,Home Office,United States,Sacramento,California,West
+CUST-0296,Stephen Johnson,Corporate,United States,Baltimore,Maryland,East
+CUST-0297,Jeffrey Smith,Consumer,United States,Springfield,Illinois,Central
+CUST-0298,William King,Corporate,United States,Houston,Texas,Central
+CUST-0299,Gary Williams,Home Office,United States,Raleigh,North Carolina,South
+CUST-0300,Robert Thompson,Home Office,United States,Portland,Oregon,West
+CUST-0301,Susan Roberts,Corporate,United States,Chicago,Illinois,Central
+CUST-0302,Helen Perez,Home Office,United States,Annapolis,Maryland,East
+CUST-0303,Kathleen Green,Home Office,United States,Philadelphia,Pennsylvania,East
+CUST-0304,Jacob Williams,Consumer,United States,Chicago,Illinois,Central
+CUST-0305,Jennifer Lee,Home Office,United States,St. Louis,Missouri,Central
+CUST-0306,Gary Taylor,Corporate,United States,Denver,Colorado,West
+CUST-0307,Amanda Roberts,Corporate,United States,Colorado Springs,Colorado,West
+CUST-0308,Jessica White,Corporate,United States,Memphis,Tennessee,South
+CUST-0309,Carol Lopez,Corporate,United States,Montgomery,Alabama,South
+CUST-0310,Jonathan Moore,Consumer,United States,Colorado Springs,Colorado,West
+CUST-0311,Sharon Hill,Corporate,United States,Virginia Beach,Virginia,East
+CUST-0312,Susan Garcia,Corporate,United States,Madison,Wisconsin,Central
+CUST-0313,Laura Hill,Corporate,United States,Savannah,Georgia,South
+CUST-0314,Laura Williams,Corporate,United States,St. Louis,Missouri,Central
+CUST-0315,Linda Jones,Consumer,United States,Charlotte,North Carolina,South
+CUST-0316,Charles Hill,Consumer,United States,Orlando,Florida,South
+CUST-0317,Steven Roberts,Home Office,United States,Cleveland,Ohio,Central
+CUST-0318,John Hill,Corporate,United States,Annapolis,Maryland,East
+CUST-0319,Melissa Lewis,Home Office,United States,Phoenix,Arizona,West
+CUST-0320,Edward Sanchez,Consumer,United States,Madison,Wisconsin,Central
+CUST-0321,Joseph Johnson,Home Office,United States,Worcester,Massachusetts,East
+CUST-0322,Jessica Taylor,Consumer,United States,Madison,Wisconsin,Central
+CUST-0323,Benjamin Jackson,Consumer,United States,Atlanta,Georgia,South
+CUST-0324,Elizabeth Lewis,Consumer,United States,Annapolis,Maryland,East
+CUST-0325,Kevin Nelson,Home Office,United States,Milwaukee,Wisconsin,Central
+CUST-0326,Helen Jackson,Corporate,United States,Chicago,Illinois,Central
+CUST-0327,Shirley Anderson,Consumer,United States,Seattle,Washington,West
+CUST-0328,Amy Johnson,Corporate,United States,St. Louis,Missouri,Central
+CUST-0329,Larry Rodriguez,Corporate,United States,San Diego,California,West
+CUST-0330,Kathleen King,Consumer,United States,Nashville,Tennessee,South
+CUST-0331,Kevin Adams,Home Office,United States,Reno,Nevada,West
+CUST-0332,Jonathan Thompson,Consumer,United States,Richmond,Virginia,East
+CUST-0333,Sharon Allen,Consumer,United States,San Jose,California,West
+CUST-0334,Kenneth Hernandez,Corporate,United States,Newark,New Jersey,East
+CUST-0335,Jonathan Jackson,Home Office,United States,Portland,Oregon,West
+CUST-0336,Larry Moore,Home Office,United States,Annapolis,Maryland,East
+CUST-0337,Stephen Garcia,Consumer,United States,Richmond,Virginia,East
+CUST-0338,Emma Campbell,Consumer,United States,Kansas City,Missouri,Central
+CUST-0339,William Williams,Home Office,United States,Milwaukee,Wisconsin,Central
+CUST-0340,Rebecca Flores,Home Office,United States,Reno,Nevada,West
+CUST-0341,Kenneth Walker,Corporate,United States,Annapolis,Maryland,East
+CUST-0342,Jacob Jones,Corporate,United States,Spokane,Washington,West
+CUST-0343,Kathleen Robinson,Corporate,United States,Newark,New Jersey,East
+CUST-0344,Kevin Campbell,Corporate,United States,Detroit,Michigan,Central
+CUST-0345,Shirley Scott,Corporate,United States,Portland,Oregon,West
+CUST-0346,Jessica Moore,Consumer,United States,Atlanta,Georgia,South
+CUST-0347,Michael Jackson,Consumer,United States,Baton Rouge,Louisiana,South
+CUST-0348,Daniel Lee,Corporate,United States,Chicago,Illinois,Central
+CUST-0349,Shirley Robinson,Consumer,United States,Raleigh,North Carolina,South
+CUST-0350,Barbara Sanchez,Home Office,United States,Atlanta,Georgia,South
+CUST-0351,Amanda Brown,Home Office,United States,Eugene,Oregon,West
+CUST-0352,Gary Jackson,Consumer,United States,Sacramento,California,West
+CUST-0353,Dorothy Campbell,Consumer,United States,Grand Rapids,Michigan,Central
+CUST-0354,Stephanie Brown,Consumer,United States,Jersey City,New Jersey,East
+CUST-0355,Deborah Allen,Home Office,United States,Baton Rouge,Louisiana,South
+CUST-0356,Benjamin Davis,Corporate,United States,Rochester,New York,East
+CUST-0357,Carol Scott,Home Office,United States,Chicago,Illinois,Central
+CUST-0358,Shirley Sanchez,Consumer,United States,Los Angeles,California,West
+CUST-0359,Brian Walker,Corporate,United States,Atlanta,Georgia,South
+CUST-0360,Benjamin Lee,Home Office,United States,Worcester,Massachusetts,East
+CUST-0361,Carol Allen,Corporate,United States,Montgomery,Alabama,South
+CUST-0362,Robert White,Corporate,United States,Milwaukee,Wisconsin,Central
+CUST-0363,Scott Martin,Corporate,United States,Tucson,Arizona,West
+CUST-0364,Scott Torres,Home Office,United States,Baltimore,Maryland,East
+CUST-0365,Kathleen Hernandez,Consumer,United States,Atlanta,Georgia,South
+CUST-0366,Brenda Hall,Corporate,United States,Seattle,Washington,West
+CUST-0367,Kevin Clark,Corporate,United States,Boston,Massachusetts,East
+CUST-0368,Eric Roberts,Home Office,United States,Birmingham,Alabama,South
+CUST-0369,Sarah King,Home Office,United States,Virginia Beach,Virginia,East
+CUST-0370,Kathleen King,Corporate,United States,Charlotte,North Carolina,South
+CUST-0371,Stephen Perez,Home Office,United States,Madison,Wisconsin,Central
+CUST-0372,Kathleen Gonzalez,Consumer,United States,Jersey City,New Jersey,East
+CUST-0373,Kenneth Roberts,Home Office,United States,Milwaukee,Wisconsin,Central
+CUST-0374,Nicholas Lee,Corporate,United States,Raleigh,North Carolina,South
+CUST-0375,Jessica Torres,Consumer,United States,Memphis,Tennessee,South
+CUST-0376,Emily Williams,Corporate,United States,Milwaukee,Wisconsin,Central
+CUST-0377,Ryan Adams,Consumer,United States,Madison,Wisconsin,Central
+CUST-0378,Margaret Wright,Consumer,United States,St. Louis,Missouri,Central
+CUST-0379,Susan Flores,Home Office,United States,Philadelphia,Pennsylvania,East
+CUST-0380,Angela Anderson,Corporate,United States,New York City,New York,East
+CUST-0381,Brian Rivera,Consumer,United States,Orlando,Florida,South
+CUST-0382,Larry Hernandez,Corporate,United States,Montgomery,Alabama,South
+CUST-0383,Margaret Carter,Home Office,United States,Cleveland,Ohio,Central
+CUST-0384,Linda Roberts,Home Office,United States,Denver,Colorado,West
+CUST-0385,John Lopez,Corporate,United States,Atlanta,Georgia,South
+CUST-0386,Amy Lopez,Corporate,United States,Houston,Texas,Central
+CUST-0387,Justin Hill,Corporate,United States,Eugene,Oregon,West
+CUST-0388,Helen King,Corporate,United States,Savannah,Georgia,South
+CUST-0389,Anthony Davis,Home Office,United States,Springfield,Illinois,Central
+CUST-0390,Paul Rivera,Corporate,United States,Albany,New York,East
+CUST-0391,Justin Baker,Corporate,United States,Pittsburgh,Pennsylvania,East
+CUST-0392,Shirley Lee,Consumer,United States,Las Vegas,Nevada,West
+CUST-0393,Sarah Walker,Corporate,United States,Chicago,Illinois,Central
+CUST-0394,Deborah Thomas,Corporate,United States,Raleigh,North Carolina,South
+CUST-0395,Scott Campbell,Home Office,United States,Eugene,Oregon,West
+CUST-0396,Steven Brown,Consumer,United States,Reno,Nevada,West
+CUST-0397,Stephanie Baker,Home Office,United States,Milwaukee,Wisconsin,Central
+CUST-0398,Emily White,Corporate,United States,Philadelphia,Pennsylvania,East
+CUST-0399,Karen Robinson,Home Office,United States,Grand Rapids,Michigan,Central
+CUST-0400,Betty Carter,Home Office,United States,Baltimore,Maryland,East
+CUST-0401,Laura King,Consumer,United States,Houston,Texas,Central
+CUST-0402,Larry Allen,Consumer,United States,Richmond,Virginia,East
+CUST-0403,Michelle King,Home Office,United States,Orlando,Florida,South
+CUST-0404,Scott Young,Consumer,United States,Tucson,Arizona,West
+CUST-0405,Jacob Rodriguez,Home Office,United States,Nashville,Tennessee,South
+CUST-0406,Cynthia Baker,Corporate,United States,Milwaukee,Wisconsin,Central
+CUST-0407,Paul Smith,Consumer,United States,Richmond,Virginia,East
+CUST-0408,Jeffrey Thompson,Consumer,United States,Phoenix,Arizona,West
+CUST-0409,Gary Williams,Consumer,United States,Detroit,Michigan,Central
+CUST-0410,Rebecca White,Corporate,United States,Memphis,Tennessee,South
+CUST-0411,William Baker,Consumer,United States,Annapolis,Maryland,East
+CUST-0412,Matthew Wright,Home Office,United States,New Orleans,Louisiana,South
+CUST-0413,Donald Smith,Home Office,United States,Eugene,Oregon,West
+CUST-0414,Helen Ramirez,Corporate,United States,Atlanta,Georgia,South
+CUST-0415,George Martinez,Consumer,United States,Chicago,Illinois,Central
+CUST-0416,Rebecca Flores,Consumer,United States,Seattle,Washington,West
+CUST-0417,Richard Hill,Consumer,United States,Las Vegas,Nevada,West
+CUST-0418,Jennifer Sanchez,Consumer,United States,Atlanta,Georgia,South
+CUST-0419,Sarah Allen,Home Office,United States,Springfield,Illinois,Central
+CUST-0420,Brandon Roberts,Consumer,United States,Springfield,Illinois,Central
+CUST-0421,Jonathan Anderson,Consumer,United States,Raleigh,North Carolina,South
+CUST-0422,Anna Nguyen,Home Office,United States,Annapolis,Maryland,East
+CUST-0423,Amy Brown,Home Office,United States,Madison,Wisconsin,Central
+CUST-0424,Kevin Hall,Corporate,United States,Nashville,Tennessee,South
+CUST-0425,Ronald Lopez,Corporate,United States,Atlanta,Georgia,South
+CUST-0426,Charles Robinson,Corporate,United States,Tucson,Arizona,West
+CUST-0427,Anna King,Corporate,United States,Boston,Massachusetts,East
+CUST-0428,Mark Perez,Consumer,United States,Reno,Nevada,West
+CUST-0429,Stephen Campbell,Corporate,United States,Albany,New York,East
+CUST-0430,Nicole Hill,Home Office,United States,San Francisco,California,West
+CUST-0431,Anna Wilson,Corporate,United States,Savannah,Georgia,South
+CUST-0432,Mary Wilson,Home Office,United States,Baltimore,Maryland,East
+CUST-0433,Kathleen Thomas,Home Office,United States,Boston,Massachusetts,East
+CUST-0434,Michelle Roberts,Home Office,United States,Grand Rapids,Michigan,Central
+CUST-0435,Amanda Martin,Corporate,United States,Cincinnati,Ohio,Central
+CUST-0436,Cynthia Miller,Corporate,United States,Charlotte,North Carolina,South
+CUST-0437,Kevin Clark,Home Office,United States,Phoenix,Arizona,West
+CUST-0438,Charles Johnson,Corporate,United States,St. Louis,Missouri,Central
+CUST-0439,Karen Gonzalez,Home Office,United States,Springfield,Illinois,Central
+CUST-0440,Ashley Young,Home Office,United States,Cleveland,Ohio,Central
+CUST-0441,Nicholas Robinson,Consumer,United States,Annapolis,Maryland,East
+CUST-0442,Sarah Campbell,Home Office,United States,Atlanta,Georgia,South
+CUST-0443,John Jones,Consumer,United States,Sacramento,California,West
+CUST-0444,Sandra Jones,Home Office,United States,Buffalo,New York,East
+CUST-0445,Jacob White,Home Office,United States,Tucson,Arizona,West
+CUST-0446,Nicholas Johnson,Consumer,United States,Tucson,Arizona,West
+CUST-0447,Robert King,Consumer,United States,St. Louis,Missouri,Central
+CUST-0448,Eric Hall,Consumer,United States,Atlanta,Georgia,South
+CUST-0449,Angela Martinez,Corporate,United States,Pittsburgh,Pennsylvania,East
+CUST-0450,Andrew Sanchez,Corporate,United States,Eugene,Oregon,West
+CUST-0451,Justin Thomas,Home Office,United States,Newark,New Jersey,East
+CUST-0452,John Garcia,Home Office,United States,Memphis,Tennessee,South
+CUST-0453,Gary Brown,Consumer,United States,Denver,Colorado,West
+CUST-0454,Amy Ramirez,Home Office,United States,Kansas City,Missouri,Central
+CUST-0455,Jennifer Anderson,Corporate,United States,Annapolis,Maryland,East
+CUST-0456,Jennifer Jones,Consumer,United States,Kansas City,Missouri,Central
+CUST-0457,Kevin Johnson,Home Office,United States,Richmond,Virginia,East
+CUST-0458,Timothy Jones,Home Office,United States,Chicago,Illinois,Central
+CUST-0459,Deborah Baker,Home Office,United States,Detroit,Michigan,Central
+CUST-0460,William Allen,Corporate,United States,Houston,Texas,Central
+CUST-0461,Sandra Jones,Corporate,United States,St. Louis,Missouri,Central
+CUST-0462,Patricia Green,Consumer,United States,Grand Rapids,Michigan,Central
+CUST-0463,Amanda Scott,Home Office,United States,Nashville,Tennessee,South
+CUST-0464,Scott Nelson,Consumer,United States,Tampa,Florida,South
+CUST-0465,Elizabeth Garcia,Home Office,United States,Springfield,Illinois,Central
+CUST-0466,Karen Mitchell,Consumer,United States,Raleigh,North Carolina,South
+CUST-0467,Barbara Smith,Corporate,United States,Grand Rapids,Michigan,Central
+CUST-0468,Susan Rodriguez,Corporate,United States,Spokane,Washington,West
+CUST-0469,Anna Scott,Consumer,United States,Miami,Florida,South
+CUST-0470,Amanda Scott,Corporate,United States,Tucson,Arizona,West
+CUST-0471,Mary Jackson,Home Office,United States,Nashville,Tennessee,South
+CUST-0472,Anna Thomas,Consumer,United States,Annapolis,Maryland,East
+CUST-0473,Sarah Moore,Consumer,United States,Cleveland,Ohio,Central
+CUST-0474,David Hernandez,Corporate,United States,Raleigh,North Carolina,South
+CUST-0475,Kathleen Jones,Home Office,United States,Columbus,Ohio,Central
+CUST-0476,Amy Hill,Consumer,United States,Boston,Massachusetts,East
+CUST-0477,Kenneth Smith,Corporate,United States,Raleigh,North Carolina,South
+CUST-0478,Ryan Perez,Corporate,United States,Birmingham,Alabama,South
+CUST-0479,Michelle Hill,Consumer,United States,Worcester,Massachusetts,East
+CUST-0480,Timothy Lee,Home Office,United States,Madison,Wisconsin,Central
+CUST-0481,Ashley Lee,Corporate,United States,Raleigh,North Carolina,South
+CUST-0482,Joseph Torres,Home Office,United States,Richmond,Virginia,East
+CUST-0483,Larry Johnson,Corporate,United States,Birmingham,Alabama,South
+CUST-0484,Emily Hall,Consumer,United States,Reno,Nevada,West
+CUST-0485,Kenneth Thomas,Home Office,United States,Milwaukee,Wisconsin,Central
+CUST-0486,Jeffrey Harris,Home Office,United States,Reno,Nevada,West
+CUST-0487,Stephanie Wright,Corporate,United States,New Orleans,Louisiana,South
+CUST-0488,Stephen Hill,Home Office,United States,San Francisco,California,West
+CUST-0489,Amanda Hernandez,Corporate,United States,Tucson,Arizona,West
+CUST-0490,Sharon Miller,Consumer,United States,San Diego,California,West
+CUST-0491,Shirley Mitchell,Corporate,United States,Worcester,Massachusetts,East
+CUST-0492,Cynthia Roberts,Corporate,United States,Newark,New Jersey,East
+CUST-0493,Susan Jackson,Home Office,United States,Miami,Florida,South
+CUST-0494,Charles Thompson,Consumer,United States,Cleveland,Ohio,Central
+CUST-0495,Jonathan Walker,Corporate,United States,Detroit,Michigan,Central
+CUST-0496,Laura Lee,Home Office,United States,Portland,Oregon,West
+CUST-0497,Joseph Johnson,Home Office,United States,Milwaukee,Wisconsin,Central
+CUST-0498,Nancy Mitchell,Home Office,United States,Richmond,Virginia,East
+CUST-0499,Daniel Perez,Corporate,United States,Nashville,Tennessee,South
+CUST-0500,Lisa Lopez,Home Office,United States,Nashville,Tennessee,South
+CUST-0501,Benjamin Gonzalez,Corporate,United States,Baton Rouge,Louisiana,South
+CUST-0502,James Rivera,Home Office,United States,Pittsburgh,Pennsylvania,East
+CUST-0503,David Torres,Corporate,United States,Phoenix,Arizona,West
+CUST-0504,Michelle Gonzalez,Home Office,United States,Tampa,Florida,South
+CUST-0505,Nicholas King,Home Office,United States,St. Louis,Missouri,Central
+CUST-0506,Timothy Nguyen,Corporate,United States,Eugene,Oregon,West
+CUST-0507,Emma Lopez,Home Office,United States,Kansas City,Missouri,Central
+CUST-0508,Sarah Lee,Consumer,United States,Spokane,Washington,West
+CUST-0509,Lisa White,Corporate,United States,Virginia Beach,Virginia,East
+CUST-0510,Brandon Rodriguez,Corporate,United States,Nashville,Tennessee,South
+CUST-0511,Stephen Hall,Corporate,United States,Richmond,Virginia,East
+CUST-0512,Joshua Rodriguez,Home Office,United States,Jersey City,New Jersey,East
+CUST-0513,Michael Thompson,Consumer,United States,Las Vegas,Nevada,West
+CUST-0514,Deborah Scott,Corporate,United States,Memphis,Tennessee,South
+CUST-0515,Ryan Young,Consumer,United States,New York City,New York,East
+CUST-0516,Emily Williams,Consumer,United States,Springfield,Illinois,Central
+CUST-0517,Jacob Torres,Home Office,United States,New Orleans,Louisiana,South
+CUST-0518,Joseph Moore,Home Office,United States,Kansas City,Missouri,Central
+CUST-0519,Ryan Wright,Home Office,United States,Boston,Massachusetts,East
+CUST-0520,Ashley Martin,Corporate,United States,Reno,Nevada,West
+CUST-0521,Barbara Lewis,Home Office,United States,Seattle,Washington,West
+CUST-0522,Pamela Hall,Consumer,United States,Madison,Wisconsin,Central
+CUST-0523,Benjamin Rodriguez,Home Office,United States,Philadelphia,Pennsylvania,East
+CUST-0524,George Wright,Corporate,United States,Kansas City,Missouri,Central
+CUST-0525,Emily Jackson,Consumer,United States,Kansas City,Missouri,Central
+CUST-0526,Jason Brown,Home Office,United States,Milwaukee,Wisconsin,Central
+CUST-0527,Thomas Thomas,Consumer,United States,Annapolis,Maryland,East
+CUST-0528,Timothy Young,Home Office,United States,Virginia Beach,Virginia,East
+CUST-0529,Rebecca Harris,Corporate,United States,Miami,Florida,South
+CUST-0530,Shirley Mitchell,Corporate,United States,Madison,Wisconsin,Central
+CUST-0531,Nicholas Lee,Home Office,United States,Denver,Colorado,West
+CUST-0532,Jacob Green,Consumer,United States,San Antonio,Texas,Central
+CUST-0533,Jeffrey Wilson,Corporate,United States,Raleigh,North Carolina,South
+CUST-0534,Carol Scott,Corporate,United States,Virginia Beach,Virginia,East
+CUST-0535,Michael Williams,Consumer,United States,Colorado Springs,Colorado,West
+CUST-0536,Jessica Hernandez,Corporate,United States,Nashville,Tennessee,South
+CUST-0537,Margaret Hall,Consumer,United States,Annapolis,Maryland,East
+CUST-0538,Kimberly Garcia,Corporate,United States,Columbus,Ohio,Central
+CUST-0539,Nancy Brown,Home Office,United States,Montgomery,Alabama,South
+CUST-0540,Sandra Ramirez,Consumer,United States,Denver,Colorado,West
+CUST-0541,Betty Walker,Consumer,United States,Tacoma,Washington,West
+CUST-0542,Jonathan Baker,Home Office,United States,Miami,Florida,South
+CUST-0543,Carol Davis,Corporate,United States,Birmingham,Alabama,South
+CUST-0544,Elizabeth Anderson,Consumer,United States,Miami,Florida,South
+CUST-0545,Kevin White,Consumer,United States,Springfield,Illinois,Central
+CUST-0546,Charles Jones,Corporate,United States,Phoenix,Arizona,West
+CUST-0547,George Campbell,Corporate,United States,Baltimore,Maryland,East
+CUST-0548,Benjamin Baker,Consumer,United States,Atlanta,Georgia,South
+CUST-0549,Sarah Carter,Corporate,United States,Tucson,Arizona,West
+CUST-0550,Jeffrey Lee,Home Office,United States,Pittsburgh,Pennsylvania,East
+CUST-0551,William Thomas,Home Office,United States,Milwaukee,Wisconsin,Central
+CUST-0552,Kenneth Wilson,Corporate,United States,Annapolis,Maryland,East
+CUST-0553,Michael Thomas,Consumer,United States,Nashville,Tennessee,South
+CUST-0554,Amy Green,Corporate,United States,Phoenix,Arizona,West
+CUST-0555,Kevin Rodriguez,Corporate,United States,Baton Rouge,Louisiana,South
+CUST-0556,Helen Baker,Consumer,United States,Boston,Massachusetts,East
+CUST-0557,Pamela Jones,Consumer,United States,Portland,Oregon,West
+CUST-0558,Linda Sanchez,Corporate,United States,Madison,Wisconsin,Central
+CUST-0559,Stephanie Garcia,Corporate,United States,Newark,New Jersey,East
+CUST-0560,William Allen,Corporate,United States,Pittsburgh,Pennsylvania,East
+CUST-0561,Pamela Green,Home Office,United States,Eugene,Oregon,West
+CUST-0562,Steven Brown,Consumer,United States,Rochester,New York,East
+CUST-0563,Jacob Flores,Consumer,United States,Portland,Oregon,West
+CUST-0564,Mary Rivera,Consumer,United States,Baltimore,Maryland,East
+CUST-0565,Amy Thompson,Consumer,United States,Springfield,Illinois,Central
+CUST-0566,Andrew Campbell,Corporate,United States,San Diego,California,West
+CUST-0567,Andrew King,Corporate,United States,Portland,Oregon,West
+CUST-0568,Jacob Allen,Home Office,United States,San Antonio,Texas,Central
+CUST-0569,Nancy White,Home Office,United States,Newark,New Jersey,East
+CUST-0570,Joseph Anderson,Consumer,United States,Los Angeles,California,West
+CUST-0571,Jennifer Walker,Consumer,United States,Detroit,Michigan,Central
+CUST-0572,John Scott,Consumer,United States,Savannah,Georgia,South
+CUST-0573,Rebecca Campbell,Home Office,United States,Columbus,Ohio,Central
+CUST-0574,Melissa Davis,Home Office,United States,Seattle,Washington,West
+CUST-0575,Jennifer Sanchez,Corporate,United States,Reno,Nevada,West
+CUST-0576,Michelle Garcia,Consumer,United States,Tampa,Florida,South
+CUST-0577,Emily Torres,Corporate,United States,Milwaukee,Wisconsin,Central
+CUST-0578,Melissa Nguyen,Consumer,United States,Atlanta,Georgia,South
+CUST-0579,James Clark,Corporate,United States,Tacoma,Washington,West
+CUST-0580,Mary Perez,Home Office,United States,Colorado Springs,Colorado,West
+CUST-0581,Donna Miller,Corporate,United States,Richmond,Virginia,East
+CUST-0582,Nicholas Brown,Consumer,United States,Annapolis,Maryland,East
+CUST-0583,Jennifer Anderson,Corporate,United States,Montgomery,Alabama,South
+CUST-0584,William Nguyen,Home Office,United States,Phoenix,Arizona,West
+CUST-0585,Timothy Jones,Consumer,United States,Las Vegas,Nevada,West
+CUST-0586,Emily Taylor,Corporate,United States,Grand Rapids,Michigan,Central
+CUST-0587,Laura Moore,Consumer,United States,Buffalo,New York,East
+CUST-0588,Scott Miller,Corporate,United States,Buffalo,New York,East
+CUST-0589,Cynthia Lee,Consumer,United States,Tampa,Florida,South
+CUST-0590,Laura Martin,Consumer,United States,Charlotte,North Carolina,South
+CUST-0591,Daniel Baker,Consumer,United States,Milwaukee,Wisconsin,Central
+CUST-0592,Michelle Martinez,Corporate,United States,Denver,Colorado,West
+CUST-0593,Timothy Allen,Corporate,United States,Colorado Springs,Colorado,West
+CUST-0594,Matthew Johnson,Consumer,United States,Nashville,Tennessee,South
+CUST-0595,Cynthia Miller,Consumer,United States,New York City,New York,East
+CUST-0596,Donald Rodriguez,Home Office,United States,Worcester,Massachusetts,East
+CUST-0597,William Nguyen,Consumer,United States,Houston,Texas,Central
+CUST-0598,Margaret Adams,Corporate,United States,Atlanta,Georgia,South
+CUST-0599,Jessica Williams,Home Office,United States,Orlando,Florida,South
+CUST-0600,Sharon Campbell,Corporate,United States,Nashville,Tennessee,South
+CUST-0601,Jeffrey Lopez,Corporate,United States,Chicago,Illinois,Central
+CUST-0602,Kimberly Lewis,Home Office,United States,Buffalo,New York,East
+CUST-0603,Emily Young,Consumer,United States,Baton Rouge,Louisiana,South
+CUST-0604,Barbara Moore,Consumer,United States,Savannah,Georgia,South
+CUST-0605,Angela Thomas,Corporate,United States,Reno,Nevada,West
+CUST-0606,Helen Young,Corporate,United States,St. Louis,Missouri,Central
+CUST-0607,Andrew Lopez,Consumer,United States,Portland,Oregon,West
+CUST-0608,Kimberly Brown,Home Office,United States,Baton Rouge,Louisiana,South
+CUST-0609,Sandra Hernandez,Consumer,United States,Tacoma,Washington,West
+CUST-0610,Andrew Wright,Corporate,United States,Tacoma,Washington,West
+CUST-0611,Amanda Lopez,Home Office,United States,Pittsburgh,Pennsylvania,East
+CUST-0612,Amanda Nguyen,Home Office,United States,Colorado Springs,Colorado,West
+CUST-0613,Justin Martinez,Consumer,United States,Worcester,Massachusetts,East
+CUST-0614,Nicholas Williams,Home Office,United States,San Francisco,California,West
+CUST-0615,Donald Johnson,Home Office,United States,Tampa,Florida,South
+CUST-0616,Margaret Rodriguez,Corporate,United States,Milwaukee,Wisconsin,Central
+CUST-0617,Linda Johnson,Consumer,United States,Richmond,Virginia,East
+CUST-0618,Angela White,Home Office,United States,Eugene,Oregon,West
+CUST-0619,Richard Perez,Consumer,United States,Columbus,Ohio,Central
+CUST-0620,Sharon Green,Consumer,United States,Montgomery,Alabama,South
+CUST-0621,Anna Hall,Corporate,United States,Chicago,Illinois,Central
+CUST-0622,Donna Campbell,Home Office,United States,Chicago,Illinois,Central
+CUST-0623,James Hall,Consumer,United States,New Orleans,Louisiana,South
+CUST-0624,Nicole Lee,Corporate,United States,Baltimore,Maryland,East
+CUST-0625,Charles Perez,Corporate,United States,Spokane,Washington,West
+CUST-0626,Nancy Green,Corporate,United States,Colorado Springs,Colorado,West
+CUST-0627,Mary Taylor,Corporate,United States,Philadelphia,Pennsylvania,East
+CUST-0628,Paul Miller,Corporate,United States,Sacramento,California,West
+CUST-0629,Rebecca Hernandez,Corporate,United States,Memphis,Tennessee,South
+CUST-0630,Helen Harris,Consumer,United States,Las Vegas,Nevada,West
+CUST-0631,Laura Jones,Corporate,United States,Portland,Oregon,West
+CUST-0632,Dorothy Miller,Corporate,United States,Portland,Oregon,West
+CUST-0633,Daniel Campbell,Corporate,United States,Phoenix,Arizona,West
+CUST-0634,Brandon Flores,Corporate,United States,Birmingham,Alabama,South
+CUST-0635,Nancy Hill,Consumer,United States,Atlanta,Georgia,South
+CUST-0636,Brian Wilson,Home Office,United States,Worcester,Massachusetts,East
+CUST-0637,Joshua Martin,Corporate,United States,New York City,New York,East
+CUST-0638,Brenda Scott,Corporate,United States,Atlanta,Georgia,South
+CUST-0639,James Ramirez,Consumer,United States,Eugene,Oregon,West
+CUST-0640,Richard Johnson,Consumer,United States,Pittsburgh,Pennsylvania,East
+CUST-0641,Gary Davis,Corporate,United States,Grand Rapids,Michigan,Central
+CUST-0642,Dorothy Garcia,Corporate,United States,Savannah,Georgia,South
+CUST-0643,Melissa Lopez,Corporate,United States,Tampa,Florida,South
+CUST-0644,Cynthia Taylor,Consumer,United States,Newark,New Jersey,East
+CUST-0645,Richard Garcia,Home Office,United States,St. Louis,Missouri,Central
+CUST-0646,Sandra Scott,Home Office,United States,Reno,Nevada,West
+CUST-0647,Gary Torres,Consumer,United States,Worcester,Massachusetts,East
+CUST-0648,Timothy Rivera,Consumer,United States,Phoenix,Arizona,West
+CUST-0649,Laura Lopez,Consumer,United States,Philadelphia,Pennsylvania,East
+CUST-0650,Jennifer Ramirez,Consumer,United States,Colorado Springs,Colorado,West
+CUST-0651,Charles Hill,Consumer,United States,Cincinnati,Ohio,Central
+CUST-0652,Barbara Harris,Corporate,United States,Baton Rouge,Louisiana,South
+CUST-0653,Jonathan Robinson,Consumer,United States,Colorado Springs,Colorado,West
+CUST-0654,Rebecca Martinez,Consumer,United States,Richmond,Virginia,East
+CUST-0655,Justin Roberts,Corporate,United States,Eugene,Oregon,West
+CUST-0656,Dorothy Harris,Consumer,United States,Baton Rouge,Louisiana,South
+CUST-0657,Matthew Moore,Consumer,United States,Savannah,Georgia,South
+CUST-0658,Timothy Perez,Corporate,United States,Rochester,New York,East
+CUST-0659,Melissa Johnson,Corporate,United States,Cleveland,Ohio,Central
+CUST-0660,Nicholas Hall,Corporate,United States,Seattle,Washington,West
+CUST-0661,Ryan Roberts,Corporate,United States,Cincinnati,Ohio,Central
+CUST-0662,Nicole Adams,Consumer,United States,Spokane,Washington,West
+CUST-0663,Jason Mitchell,Consumer,United States,Baton Rouge,Louisiana,South
+CUST-0664,Shirley Hernandez,Consumer,United States,Eugene,Oregon,West
+CUST-0665,Angela Torres,Consumer,United States,Seattle,Washington,West
+CUST-0666,Linda Thomas,Corporate,United States,Las Vegas,Nevada,West
+CUST-0667,Margaret Moore,Home Office,United States,Grand Rapids,Michigan,Central
+CUST-0668,Jessica Baker,Corporate,United States,Spokane,Washington,West
+CUST-0669,Brandon Lewis,Corporate,United States,Worcester,Massachusetts,East
+CUST-0670,Daniel Taylor,Corporate,United States,Portland,Oregon,West
+CUST-0671,Michael Hernandez,Home Office,United States,Philadelphia,Pennsylvania,East
+CUST-0672,Mark Moore,Home Office,United States,New Orleans,Louisiana,South
+CUST-0673,Mary Walker,Home Office,United States,Baltimore,Maryland,East
+CUST-0674,Mary Anderson,Home Office,United States,St. Louis,Missouri,Central
+CUST-0675,Kimberly Ramirez,Corporate,United States,Raleigh,North Carolina,South
+CUST-0676,Betty Robinson,Home Office,United States,Madison,Wisconsin,Central
+CUST-0677,Susan Smith,Corporate,United States,St. Louis,Missouri,Central
+CUST-0678,Susan Walker,Home Office,United States,Eugene,Oregon,West
+CUST-0679,Michelle Moore,Consumer,United States,Madison,Wisconsin,Central
+CUST-0680,Karen King,Home Office,United States,Rochester,New York,East
+CUST-0681,Kevin Baker,Home Office,United States,Baltimore,Maryland,East
+CUST-0682,Amy Jackson,Corporate,United States,Grand Rapids,Michigan,Central
+CUST-0683,John Nguyen,Home Office,United States,Newark,New Jersey,East
+CUST-0684,Stephen Green,Home Office,United States,Montgomery,Alabama,South
+CUST-0685,Kenneth Hernandez,Corporate,United States,Newark,New Jersey,East
+CUST-0686,Thomas Mitchell,Home Office,United States,Milwaukee,Wisconsin,Central
+CUST-0687,Brian Adams,Consumer,United States,Spokane,Washington,West
+CUST-0688,Donna Clark,Home Office,United States,Cleveland,Ohio,Central
+CUST-0689,Emily Robinson,Home Office,United States,Las Vegas,Nevada,West
+CUST-0690,Scott Nguyen,Home Office,United States,Las Vegas,Nevada,West
+CUST-0691,Jessica Baker,Corporate,United States,Baton Rouge,Louisiana,South
+CUST-0692,Michael Martinez,Corporate,United States,Pittsburgh,Pennsylvania,East
+CUST-0693,Justin Robinson,Consumer,United States,Newark,New Jersey,East
+CUST-0694,Nicholas Perez,Consumer,United States,Newark,New Jersey,East
+CUST-0695,Laura Moore,Corporate,United States,Philadelphia,Pennsylvania,East
+CUST-0696,Barbara Rodriguez,Corporate,United States,Montgomery,Alabama,South
+CUST-0697,Jeffrey Walker,Home Office,United States,Miami,Florida,South
+CUST-0698,Margaret Campbell,Home Office,United States,Austin,Texas,Central
+CUST-0699,Anthony Johnson,Consumer,United States,Denver,Colorado,West
+CUST-0700,George Martin,Home Office,United States,Rochester,New York,East
+CUST-0701,Pamela Martin,Corporate,United States,New York City,New York,East
+CUST-0702,Emily Robinson,Corporate,United States,Detroit,Michigan,Central
+CUST-0703,Nicholas Thompson,Consumer,United States,Pittsburgh,Pennsylvania,East
+CUST-0704,Sandra Anderson,Home Office,United States,Philadelphia,Pennsylvania,East
+CUST-0705,Eric Hernandez,Corporate,United States,Portland,Oregon,West
+CUST-0706,Paul Roberts,Home Office,United States,Phoenix,Arizona,West
+CUST-0707,Susan Adams,Corporate,United States,Los Angeles,California,West
+CUST-0708,Ryan Harris,Corporate,United States,Tucson,Arizona,West
+CUST-0709,Karen Wilson,Home Office,United States,Eugene,Oregon,West
+CUST-0710,Richard Nelson,Corporate,United States,Kansas City,Missouri,Central
+CUST-0711,Susan Allen,Consumer,United States,Portland,Oregon,West
+CUST-0712,Amy Gonzalez,Corporate,United States,Newark,New Jersey,East
+CUST-0713,Jason Jackson,Consumer,United States,Rochester,New York,East
+CUST-0714,Kathleen Perez,Home Office,United States,New York City,New York,East
+CUST-0715,Barbara Davis,Home Office,United States,Atlanta,Georgia,South
+CUST-0716,Elizabeth Campbell,Corporate,United States,Portland,Oregon,West
+CUST-0717,Emily Taylor,Consumer,United States,Miami,Florida,South
+CUST-0718,Jennifer Jackson,Corporate,United States,Madison,Wisconsin,Central
+CUST-0719,Joseph Miller,Home Office,United States,San Francisco,California,West
+CUST-0720,Nancy Perez,Home Office,United States,Grand Rapids,Michigan,Central
+CUST-0721,Barbara White,Corporate,United States,Chicago,Illinois,Central
+CUST-0722,Stephanie Robinson,Corporate,United States,Grand Rapids,Michigan,Central
+CUST-0723,Nancy Davis,Consumer,United States,Baltimore,Maryland,East
+CUST-0724,Susan Clark,Consumer,United States,Baton Rouge,Louisiana,South
+CUST-0725,Benjamin Harris,Home Office,United States,Kansas City,Missouri,Central
+CUST-0726,Thomas Walker,Corporate,United States,Jacksonville,Florida,South
+CUST-0727,Jennifer Jones,Consumer,United States,Madison,Wisconsin,Central
+CUST-0728,Angela Roberts,Home Office,United States,Annapolis,Maryland,East
+CUST-0729,Jonathan Hall,Corporate,United States,Las Vegas,Nevada,West
+CUST-0730,George Nelson,Consumer,United States,Atlanta,Georgia,South
+CUST-0731,Daniel Allen,Consumer,United States,Nashville,Tennessee,South
+CUST-0732,Nicholas Lee,Consumer,United States,Jersey City,New Jersey,East
+CUST-0733,Eric Anderson,Consumer,United States,Nashville,Tennessee,South
+CUST-0734,Jacob Lewis,Corporate,United States,Jacksonville,Florida,South
+CUST-0735,Kevin Davis,Consumer,United States,Birmingham,Alabama,South
+CUST-0736,Stephanie Clark,Consumer,United States,Phoenix,Arizona,West
+CUST-0737,Nicole Flores,Home Office,United States,Kansas City,Missouri,Central
+CUST-0738,Jacob Perez,Corporate,United States,Dallas,Texas,Central
+CUST-0739,Brian Scott,Home Office,United States,Montgomery,Alabama,South
+CUST-0740,Laura Davis,Consumer,United States,Denver,Colorado,West
+CUST-0741,Carol Thompson,Home Office,United States,St. Louis,Missouri,Central
+CUST-0742,Susan Williams,Home Office,United States,Boston,Massachusetts,East
+CUST-0743,Jason Miller,Consumer,United States,Kansas City,Missouri,Central
+CUST-0744,Jessica Sanchez,Home Office,United States,Boston,Massachusetts,East
+CUST-0745,Carol Miller,Corporate,United States,Miami,Florida,South
+CUST-0746,Jacob Nelson,Home Office,United States,Boston,Massachusetts,East
+CUST-0747,Michael Scott,Home Office,United States,Baton Rouge,Louisiana,South
+CUST-0748,Matthew Hall,Consumer,United States,Baltimore,Maryland,East
+CUST-0749,Deborah Nelson,Corporate,United States,St. Louis,Missouri,Central
+CUST-0750,Nicole Hall,Corporate,United States,Jersey City,New Jersey,East
+CUST-0751,Emily Lewis,Home Office,United States,Pittsburgh,Pennsylvania,East
+CUST-0752,Shirley Martin,Consumer,United States,Milwaukee,Wisconsin,Central
+CUST-0753,Mark Flores,Home Office,United States,Madison,Wisconsin,Central
+CUST-0754,Thomas Rivera,Home Office,United States,Virginia Beach,Virginia,East
+CUST-0755,Joseph Carter,Home Office,United States,St. Louis,Missouri,Central
+CUST-0756,Brenda Nelson,Corporate,United States,Montgomery,Alabama,South
+CUST-0757,Mary King,Consumer,United States,Sacramento,California,West
+CUST-0758,Michael Nelson,Consumer,United States,Spokane,Washington,West
+CUST-0759,Joshua Baker,Home Office,United States,Chicago,Illinois,Central
+CUST-0760,Emily Wilson,Consumer,United States,Eugene,Oregon,West
+CUST-0761,Benjamin Baker,Consumer,United States,Annapolis,Maryland,East
+CUST-0762,Shirley Hall,Corporate,United States,Milwaukee,Wisconsin,Central
+CUST-0763,Deborah Clark,Consumer,United States,Kansas City,Missouri,Central
+CUST-0764,Paul Gonzalez,Home Office,United States,Savannah,Georgia,South
+CUST-0765,Helen Mitchell,Corporate,United States,Baltimore,Maryland,East
+CUST-0766,Laura Lopez,Home Office,United States,Seattle,Washington,West
+CUST-0767,Shirley Davis,Corporate,United States,Jacksonville,Florida,South
+CUST-0768,Anna Taylor,Consumer,United States,Pittsburgh,Pennsylvania,East
+CUST-0769,Brian Robinson,Corporate,United States,Buffalo,New York,East
+CUST-0770,Brandon Brown,Consumer,United States,Grand Rapids,Michigan,Central
+CUST-0771,Kevin King,Home Office,United States,Philadelphia,Pennsylvania,East
+CUST-0772,Daniel Clark,Consumer,United States,Tampa,Florida,South
+CUST-0773,Betty Nelson,Corporate,United States,Cleveland,Ohio,Central
+CUST-0774,Betty Carter,Consumer,United States,New Orleans,Louisiana,South
+CUST-0775,George Lewis,Consumer,United States,Baltimore,Maryland,East
+CUST-0776,Michelle Harris,Home Office,United States,Reno,Nevada,West
+CUST-0777,Joshua Johnson,Corporate,United States,St. Louis,Missouri,Central
+CUST-0778,Jennifer Jackson,Consumer,United States,Newark,New Jersey,East
+CUST-0779,Nancy Roberts,Consumer,United States,Denver,Colorado,West
+CUST-0780,Betty Baker,Home Office,United States,Orlando,Florida,South
+CUST-0781,Sharon Adams,Consumer,United States,Denver,Colorado,West
+CUST-0782,Jacob Rivera,Consumer,United States,Houston,Texas,Central
+CUST-0783,Michael Lopez,Home Office,United States,Kansas City,Missouri,Central
+CUST-0784,Sandra Taylor,Home Office,United States,Memphis,Tennessee,South
+CUST-0785,Stephanie Ramirez,Home Office,United States,San Antonio,Texas,Central
+CUST-0786,Jessica Wright,Home Office,United States,Denver,Colorado,West
+CUST-0787,Scott Williams,Corporate,United States,Portland,Oregon,West
+CUST-0788,Kenneth Hill,Corporate,United States,Eugene,Oregon,West
+CUST-0789,Timothy Nelson,Home Office,United States,Las Vegas,Nevada,West
+CUST-0790,Donald Rodriguez,Home Office,United States,Baton Rouge,Louisiana,South
+CUST-0791,Charles Martin,Consumer,United States,Dallas,Texas,Central
+CUST-0792,Jennifer Smith,Corporate,United States,New Orleans,Louisiana,South
+CUST-0793,Mark Mitchell,Home Office,United States,Springfield,Illinois,Central
+CUST-0794,Shirley Martinez,Home Office,United States,Philadelphia,Pennsylvania,East
+CUST-0795,Paul Gonzalez,Home Office,United States,Tacoma,Washington,West
+CUST-0796,Michael Carter,Corporate,United States,Birmingham,Alabama,South
+CUST-0797,David Taylor,Home Office,United States,Tacoma,Washington,West
+CUST-0798,Nicholas Perez,Consumer,United States,Chicago,Illinois,Central
+CUST-0799,Joshua Flores,Corporate,United States,Spokane,Washington,West
+CUST-0800,Laura Perez,Home Office,United States,Milwaukee,Wisconsin,Central
